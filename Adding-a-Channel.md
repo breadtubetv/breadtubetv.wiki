@@ -1,4 +1,4 @@
-## Tl;DR;
+## Overview
 
 - Create a yaml file in `data/channels/` with the slug of the channel
 - Download the channel image from YouTube and save to 'static/images'
