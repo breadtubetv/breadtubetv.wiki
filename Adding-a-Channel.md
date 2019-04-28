@@ -13,5 +13,4 @@ bake channel import petercoffin youtube https://www.youtube.com/user/petercoffin
 
 ## Issues
 
-- [ ] `bake` Library needs to be used in the `bake/` directory
-- [ ] `bake` Library doesn't download the channel image
+- [ ] `bake` needs to download videos
