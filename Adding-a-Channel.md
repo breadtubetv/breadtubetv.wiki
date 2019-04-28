@@ -10,7 +10,3 @@ https://github.com/breadtubetv/breadtubetv#script-development
 ```
 bake channel import petercoffin youtube https://www.youtube.com/user/petercoffin
 ```
-
-## Issues
-
-- [ ] `bake` needs to download videos
