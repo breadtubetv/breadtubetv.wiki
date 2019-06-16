@@ -57,8 +57,8 @@ providers:
 
 # Updating a Channel
 
-This updates the YouTube subscriber count
-.
+This updates the YouTube subscriber count.
+
 ```
 bake channel update petercoffin
 ```
