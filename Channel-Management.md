@@ -1,4 +1,4 @@
-# Creating a Channel
+# Adding a Channel
 
 ## Use the [`bake`](https://github.com/breadtubetv/bake) library to create the initial data
 
