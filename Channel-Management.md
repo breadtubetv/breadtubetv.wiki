@@ -14,6 +14,25 @@ This will make the following files
 
 `SLUG` is the unique identifier of a channel, don't put spaces, dashes, or underscores in it.
 
+## Add Tags
+
+- Edit `data/channel/SLUG.md`
+
+The current tags in the system are listed on https://breadtube.tv/channels/.
+
+For now add a breadtube tag (though at this point there's no real reason why, watch this space.
+
+```
+tags:
+- breadtube
+- organizing
+- education
+- activism
+- anarchism
+- communism
+- capitalist realism
+```
+
 ## Add Social
 
 - Edit `data/channels/SLUG.yml`
