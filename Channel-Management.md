@@ -16,7 +16,7 @@ This will make the following files
 
 ## Add Tags
 
-- Edit `data/channel/SLUG.md`
+`data/channel/SLUG.md`
 
 The current tags in the system are listed on https://breadtube.tv/channels/.
 
@@ -35,7 +35,7 @@ tags:
 
 ## Add Social
 
-- Edit `data/channels/SLUG.yml`
+`data/channels/SLUG.yml`
 
 Add the social service under the key, eg:
 
