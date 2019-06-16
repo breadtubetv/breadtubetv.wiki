@@ -55,13 +55,13 @@ providers:
     url: https://www.patreon.com/petercoffin
 ```
 
-## Updating a Channel
+# Updating a Channel
 
 ```
 bake channel update petercoffin
 ```
 
-## Updating all Channels
+# Updating all Channels
 
 ```
 bake channel update
