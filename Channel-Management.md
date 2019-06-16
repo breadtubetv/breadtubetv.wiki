@@ -12,7 +12,7 @@ This will make the following files
 - `content/channel/SLUG.md`
 - `static/img/channels/SLUG.jpg`
 
-`SLUG` refers to the unique identifier of a channel, don't put spaces, dashes, or underscores in the file.
+`SLUG` is the unique identifier of a channel, don't put spaces, dashes, or underscores in the file.
 
 ## Add Social
 
