@@ -10,4 +10,4 @@ Videos are shown on a channels page, we have a really handy tool for adding this
 
 ## [[Contributing|Contributing (Pull Requests)]]
 
-Once you've added or changed data you can create a pull request so that we can make the content live!.
+Once you've added or changed data you can create a pull request so that we can make the content live!
